@@ -134,7 +134,3 @@ Zustand was chosen because the app needs shared client-side state without backen
 - Role-based behavior is intentionally simulated on the frontend only
 - Transactions use mock demo data generated around the current date so charts and monthly comparisons stay meaningful
 - Dark mode and transaction state persist in local storage
-
-## Known Repository Issues
-
-Running `npx tsc --noEmit` currently surfaces pre-existing repo issues outside the main dashboard flow, including `components/index.ts`, `lib/types.ts`, and `tailwind.config.ts`. The core dashboard experience implemented for this scenario is independent of those files.
