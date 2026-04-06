@@ -1,0 +1,38 @@
+{
+  "siteTitle": "FinanceFlow — Calm Wealth Management",
+  "navItems": [
+    { "href": "/dashboard", "label": "Overview" },
+    { "href": "/accounts", "label": "Accounts" },
+    { "href": "/transactions", "label": "Transactions" },
+    { "href": "/analytics", "label": "Insights" }
+  ],
+  "sections": {
+    "designPhilosophy": "Design Philosophy",
+    "designRationale": "Design Rationale",
+    "clientInsights": "Client Insights"
+  },
+  "authTitles": {
+    "login": "Sign in to FinanceFlow",
+    "register": "Create your FinanceFlow account"
+  },
+  "theme": {
+    "light": {
+      "background": "#f7f8fb",
+      "card": "#ffffff",
+      "primary": "#6c5ce7",
+      "accent": "#8e7be8",
+      "border": "#e6e9ee",
+      "foreground": "#0f172a",
+      "mutedForeground": "#6b7280"
+    },
+    "dark": {
+      "background": "#0b1220",
+      "card": "#0f1724",
+      "primary": "#7c5cff",
+      "accent": "#a78bfa",
+      "border": "#1f2937",
+      "foreground": "#e6eef8",
+      "mutedForeground": "#9aa4b2"
+    }
+  }
+}

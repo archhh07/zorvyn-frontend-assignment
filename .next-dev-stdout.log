@@ -1,0 +1,16 @@
+
+> my-project@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.46:3000
+✓ Ready in 1665ms
+Creating turbopack project {
+  dir: 'C:\\Users\\HP\\Downloads\\b_ZQC2nqaXyNi-1775164414389',
+  testMode: true
+}
+
+ GET / 200 in 3.2s (next.js: 1968ms, application-code: 1234ms)
+ GET / 200 in 3.2s (next.js: 2.1s, application-code: 1074ms)
+ GET /auth/register 404 in 312ms (next.js: 170ms, application-code: 142ms)
